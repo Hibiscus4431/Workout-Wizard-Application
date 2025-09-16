@@ -1,0 +1,45 @@
+<h1>Your Workouts</h1>
+<p>
+----------------------<br>
+~ ~ Workout ~ ~<br>
+----------------------<br><br>
+Workout Exercises:<br>
+- Dumbbell Shoulder Press: This exercise works your upper body. You'll also need equipment, so be prepared! <br>
+- Cable Tricep Pushdown: This exercise works your upper body. You'll also need equipment, so be prepared! <br>
+- Dumbbell Seated Overhead Tricep Extension: This exercise works your upper body. You'll also need equipment, so be prepared! <br>
+- Cable Row: This exercise works your upper body. You'll also need equipment, so be prepared! <br>
+- Cable Lateral Pulldown: This exercise works your upper body. You'll also need equipment, so be prepared! <br>
+- Bicep Curl: This exercise works your upper body. You'll also need equipment, so be prepared! <br>
+- Hammer Curl: This exercise works your upper body. You'll also need equipment, so be prepared! <br>
+- Banded Reverse Fly: This exercise works your upper body. You'll also need equipment, so be prepared! <br>
+- Reverse Butterfly: This exercise works your upper body. You'll also need equipment, so be prepared! <br>
+- Dumbbell Shrugs: This exercise works your upper body. You'll also need equipment, so be prepared! <br>
+- Resistance Band Shrugs: This exercise works your upper body. You'll also need equipment, so be prepared! <br>
+- Reverse Snow Angels: This exercise works your upper body. <br>
+- Doorway Rows: This exercise works your upper body. <br>
+- Single Arm Row With Household Object: This exercise works your upper body. <br>
+- Bicep Curl With Household Object: This exercise works your upper body. <br>
+- Standing Reverse Fly: This exercise works your upper body. <br>
+- YTWL Exercise: This exercise works your upper body. <br>
+- Shoulder Shrugs: This exercise works your upper body. <br>
+- Dumbbell Lunges: This exercise works your lower body. You'll also need equipment, so be prepared! <br>
+- Leg Extensions: This exercise works your lower body. You'll also need equipment, so be prepared! <br>
+- Lying Leg Curl: This exercise works your lower body. You'll also need equipment, so be prepared! <br>
+- Banded Calf Raise: This exercise works your lower body. You'll also need equipment, so be prepared! <br>
+- Bodyweight Squats: This exercise works your lower body. <br>
+- Bodyweight Calf Raises: This exercise works your lower body. <br>
+- Seated Back Extensions: This exercise works your whole body. You'll also need equipment, so be prepared! <br>
+- Supermans: This exercise works your whole body. <br>
+- Floor Hyperextensions: This exercise works your whole body. <br>
+- Sit Ups: This exercise works your whole body. <br>
+<br>
+
+This may be a lot of exercises: pick and choose what's best for you!<br>
+
+Be sure to set time aside 3 day(s) per week, 30 minute(s) per day. <br>
+
+You said that you need a 60-second break every 2 exercise(s). Keep in mind that if your selected exercises are cardio-intensive or more advanced, then you may need longer breaks.<br>
+
+ Do 3-4 sets of 4-10 depending on if you are building muscle or losing weight.<br>
+ - Building muscle: low repetitions, higher weights<br>
+ - Losing weight: high repetitions, lower weights<br><br></p>
